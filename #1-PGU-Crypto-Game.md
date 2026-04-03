@@ -8,6 +8,7 @@
 - [Запуск через ngrok](Ngrok-Setup)
 
 ## Руководство пользователя
+- [Тех задание](Technical-Specification)
 - [Команды бота](Bot-Commands)
 - [Как подключить кошелек](Wallet-Connection)
 - [Механика игры](Game-Mechanics)
